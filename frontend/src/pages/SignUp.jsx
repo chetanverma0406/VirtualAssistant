@@ -1,0 +1,15 @@
+import React from 'react'
+import bg from '../assets/authBg.png'
+
+function SignUp() {
+  return (
+    <div className='w-full h-[100vh] bg-cover  flex justify-center items-center' style={{backgroundImage:`url(${bg})`}}>
+      <from className='w-[90%] h-[600px] max-w-[500px] bg-[#0000003d] backdrop-blur shadow-lg shadow-black flex flex-col items-center justify-center gap-[20px] px-[20px]'>
+         <h1 className='text-white text-[30px] font semibold mb-[30px]'>Register to <span className='text-blue-400'>Virtual Assistant</span></h1>
+        <input type='text'placeholder='Enter your Name' className='w-[full] h-[60px] outline-none border-2 border-white bg-transparent text-white placeholder-gray-300'/>
+      </from>
+    </div>
+  )
+}
+
+export default SignUp
